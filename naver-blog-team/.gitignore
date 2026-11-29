@@ -1,0 +1,13 @@
+work/
+reports/
+data/shop.json
+data/voice_profile.json
+__pycache__/
+*.pyc
+.env
+data/account.local.md
+data/real_mompick.json
+data/*.json
+!data/style.json
+!data/shop.example.json
+DIAGNOSIS.md
